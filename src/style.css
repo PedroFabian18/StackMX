@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-stack-orange: #F58435;
+  --color-stack-dark: #0D0D0D;
+}
+/* Borra todo lo demás de este archivo para evitar conflictos */
