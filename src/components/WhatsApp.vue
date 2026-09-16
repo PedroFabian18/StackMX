@@ -1,6 +1,6 @@
 <template>
   <div class="fixed bottom-6 right-6 z-[9999]">
-    <a href="https://wa.me/526862335255?text=Hola%20Stack%20MX!%20%F0%9F%91%8B%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20interesa%20una%20cotizaci%C3%B3n%20para%20un%20proyecto%20en%20Mexicali.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n?" 
+    <a href="https://wa.me/526862335255?text=Hola!%20%F0%9F%91%8B%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20interesa%20una%20cotizaci%C3%B3n%20para%20un%20proyecto.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n?" 
    target="_blank">
       <div class="relative w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_10px_30px_rgba(37,211,102,0.5)] transition-transform group-hover:scale-110 group-active:scale-95">
         <div class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-25"></div>

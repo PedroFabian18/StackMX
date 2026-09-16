@@ -11,6 +11,7 @@
   <main class="app-container">
     <Hero id="inicio" class="reveal" />
     <Services id="servicios" class="reveal" />
+    <Projects id="proyectos" class="reveal" />
     <WhyChooseUs id="porque-elegirnos" class="reveal" />
     <Faq id="faq" class="reveal" />
     <ContactForm id="contacto" class="reveal" />
@@ -25,6 +26,7 @@ import { ref, onMounted, nextTick } from 'vue'
 import Navbar from './components/Navbar.vue'
 import Hero from './components/Hero.vue'
 import Services from './components/Services.vue'
+import Projects from './components/Projects.vue'
 import WhyChooseUs from './components/WhyChooseUs.vue'
 import Faq from './components/Faq.vue'
 import ContactForm from './components/ContactForm.vue'

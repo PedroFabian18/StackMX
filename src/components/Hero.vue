@@ -46,7 +46,7 @@ onUnmounted(() => {
       </h1>
       
       <p class="hero-p">
-        Especialistas en Páginas web, Landing pages, Desarrollo web y Ecommerce en Baja California.
+        Especialistas en Páginas web, Landing pages, Desarrollo web e Ecommerce.
       </p>
       
       <div class="hero-btn-container">
@@ -60,9 +60,9 @@ onUnmounted(() => {
 
 <style scoped>
 .hero-simple {
-  /* Usamos altura fija mínima para asegurar que el navegador sepa cuánto mide */
-  min-height: 80vh;
-  padding: 100px 20px;
+  /* Reserva espacio real para la barra fija superior, especialmente en móvil. */
+  min-height: 100svh;
+  padding: 150px 20px 80px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -106,7 +106,42 @@ onUnmounted(() => {
   text-transform: uppercase;
 }
 
+@media (max-width: 767px) {
+  .hero-simple {
+    min-height: 100svh;
+    padding: 155px 18px 70px;
+    align-items: flex-start;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding-top: 52px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 10vw, 3rem);
+    line-height: 1.12;
+  }
+
+  .hero-p {
+    margin: 28px auto;
+    max-width: 340px;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hero-btn {
+    width: min(100%, 300px);
+    padding: 16px 24px;
+  }
+}
+
 @media (min-width: 768px) {
+  .hero-simple {
+    min-height: 80vh;
+    padding: 100px 20px;
+  }
+
   .hero-title { font-size: 4.5rem; }
 }
 

@@ -27,6 +27,7 @@
           <ul class="flex flex-col items-center space-y-3">
             <li><a href="#inicio" class="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors">Inicio</a></li>
             <li><a href="#servicios" class="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors">Servicios Web</a></li>
+            <li><a href="#proyectos" class="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors">Proyectos</a></li>
             <li><a href="#porque-elegirnos" class="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors">¿Porque elegirnos?</a></li>
             <li><a href="#faq" class="text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white transition-colors">FAQ</a></li>
           </ul>
@@ -36,15 +37,12 @@
           <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-orange-500">Contacto</h4>
           <div class="flex flex-col items-center space-y-2">
             <a href="https://wa.me/526861234567" class="text-[10px] font-bold text-gray-300 hover:text-orange-500 transition-colors uppercase tracking-widest">
-              WhatsApp: 686 123 4567
-            </a>
-            <a href="mailto:proyectos@stackmx.com" class="text-[10px] font-bold text-gray-300 hover:text-orange-500 transition-colors uppercase tracking-widest">
-              proyectos@stackmx.com
+              Teléfono: +52 686 233 5255
             </a>
           </div>
           <div class="pt-4">
             <a 
-              href="https://wa.me/526862335255?text=Hola%20Stack%20MX!%20%F0%9F%91%8B%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20interesa%20una%20cotizaci%C3%B3n%20para%20un%20proyecto%20en%20Mexicali.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n?" 
+              href="https://wa.me/526862335255?text=Hola!%20%F0%9F%91%8B%20Vi%20su%20p%C3%A1gina%20web%20y%20me%20interesa%20una%20cotizaci%C3%B3n%20para%20un%20proyecto.%20%C2%BFPodr%C3%ADan%20darme%20m%C3%A1s%20informaci%C3%B3n?" 
               target="_blank"
               class="bg-orange-500 hover:bg-orange-600 text-[#0f1115] font-black px-6 py-2.5 rounded-xl text-[10px] uppercase tracking-widest transition-all shadow-lg shadow-orange-500/20"
             >
@@ -58,7 +56,7 @@
     
     <div class="mt-12 text-center">
        <p class="text-[10px] font-bold text-gray-600 uppercase tracking-[0.4em]">
-         © 2025 <span class="text-gray-500">Stack MX</span> - Todos los derechos reservados
+         © 2026 <span class="text-gray-500">Stack MX</span> - Todos los derechos reservados
        </p>
     </div>
   </footer>

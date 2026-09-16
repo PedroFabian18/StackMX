@@ -3,7 +3,7 @@
     <div class="container-limit">
       <header class="header-section reveal">
         <span class="tag">Qué hacemos</span>
-        <h2 class="main-title">Servicios de Desarrollo Web en Mexicali</h2>
+        <h2 class="main-title">Servicios de Desarrollo Web</h2>
       </header>
 
       <div class="services-stack">
@@ -29,7 +29,7 @@
 // así que este componente queda limpio y ligero.
 
 const services = [
-  { title: 'Diseño Web Profesional', desc: 'Sitios web de alto rendimiento optimizados para negocios en Mexicali y BC.', icon: '🌐' },
+  { title: 'Diseño Web Profesional', desc: 'Sitios web de alto rendimiento optimizados para negocios.', icon: '🌐' },
   { title: 'Landing Pages de Venta', desc: 'Páginas de aterrizaje estratégicas diseñadas para convertir clics en clientes.', icon: '🚀' },
   { title: 'Ecommerce / Tiendas Online', desc: 'Vende tus productos en todo México con pasarelas de pago seguras y rápidas.', icon: '🛒' },
   { title: 'SEO Local y Posicionamiento', desc: 'Aparece en los primeros resultados de Google cuando busquen tus servicios.', icon: '📈' },

@@ -45,13 +45,13 @@
 <script setup>
 const reasons = [
   {
-    title: "Enfoque Local en Mexicali",
-    description: "Diseñamos estrategias que conectan con el público regional de Baja California.",
-    icon: "📍"
+    title: "Desarrollo web a la medida",
+    description: "Creamos páginas web funcionales, modernas y adaptadas a las necesidades reales de tu negocio.",
+    icon: "💻"
   },
   {
     title: "Velocidad Extrema",
-    description: "Webs ultraligeras que mejoran tu posición en Google y retienen clientes.",
+    description: "Sitios optimizados para cargar rápido y ofrecer una mejor experiencia al usuario.",
     icon: "⚡"
   },
   {
@@ -61,17 +61,17 @@ const reasons = [
   },
   {
     title: "Código Profesional",
-    description: "Estructuras limpias y escalables, sin depender de plantillas limitadas.",
+    description: "Estructuras limpias, escalables y mantenibles para proyectos serios y duraderos.",
     icon: "🛠️"
   },
   {
     title: "SEO Técnico Real",
-    description: "Tu sitio nace preparado para escalar a los primeros lugares de búsqueda.",
+    description: "Tu sitio se construye con bases técnicas correctas para facilitar su indexación en buscadores",
     icon: "🔍"
   },
   {
     title: "Acompañamiento",
-    description: "Soporte continuo para que tu plataforma nunca deje de evolucionar.",
+    description: "Te apoyamos en mejoras, ajustes y crecimiento de tu sitio conforme evolucione tu proyecto.",
     icon: "🤝"
   }
 ];

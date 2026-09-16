@@ -55,12 +55,12 @@ const toggle = (index) => {
 
 const faqs = [
   { 
-    question: "¿Cuánto tiempo tardan en entregar una página web en Mexicali?", 
-    answer: "Nuestro tiempo promedio de entrega en Mexicali es de 7 a 10 días para Landing Pages estratégicas y de 3 a 6 semanas para proyectos de Ecommerce o software a medida." 
+    question: "¿Cuánto tiempo tardan en entregar una página web?", 
+    answer: "Nuestro tiempo promedio de entrega es de 7 a 10 días para Landing Pages estratégicas y de 3 a 6 semanas para proyectos de Ecommerce o software a medida." 
   },
   { 
     question: "¿Mi sitio web aparecerá en los primeros resultados de búsqueda?", 
-    answer: "Implementamos SEO Local avanzado optimizado para el mercado de Mexicali y Baja California. Diseñamos la estructura técnica para que Google indexe tu negocio rápidamente." 
+    answer: "Implementamos SEO Local avanzado optimizado para el mercado de su región. Diseñamos la estructura técnica para que Google indexe tu negocio rápidamente." 
   },
   { 
     question: "¿El servicio incluye dominio y hosting?", 
@@ -68,7 +68,7 @@ const faqs = [
   },
   { 
     question: "¿Ofrecen mantenimiento para sitios web ya existentes?", 
-    answer: "Ofrecemos planes de mantenimiento mensual, actualizaciones de seguridad y capacitación para que puedas gestionar tu contenido de forma autónoma en Mexicali." 
+    answer: "Ofrecemos planes de mantenimiento mensual, actualizaciones de seguridad y capacitación para que puedas gestionar tu contenido de forma autónoma." 
   }
 ]
 </script>
